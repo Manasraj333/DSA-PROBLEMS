@@ -80,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
