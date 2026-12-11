@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
