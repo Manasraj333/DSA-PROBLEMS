@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0509-fibonacci-number) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/2487-remove-nodes-from-linked-list) |
 ## Array
 |  |
 | ------- |
@@ -88,4 +89,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/0876-middle-of-the-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/2487-remove-nodes-from-linked-list) |
+## Stack
+|  |
+| ------- |
+| [2487-remove-nodes-from-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/2487-remove-nodes-from-linked-list) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2487-remove-nodes-from-linked-list](https://github.com/Manasraj333/DSA-PROBLEMS/tree/master/2487-remove-nodes-from-linked-list) |
 <!---LeetCode Topics End-->
