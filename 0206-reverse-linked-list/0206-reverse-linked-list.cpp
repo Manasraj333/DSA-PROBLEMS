@@ -11,7 +11,7 @@
 class Solution {
 public:
     ListNode* reverseList(ListNode* head) {
-        ListNode *current=head,*prev=NULL,*future=NULL;
+        ListNode*prev=NULL,*future=NULL,*current=head;
 
         while(current){
             future=current->next;
@@ -22,6 +22,7 @@ public:
 
         head=prev;
         return head;
+
         
     }
 };
